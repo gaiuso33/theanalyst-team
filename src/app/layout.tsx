@@ -15,13 +15,15 @@ const montserrat = Montserrat({
   subsets: ["latin"],
 });
 
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://theanalyst-team.vercel.app"),
-  // Draft phase: keep out of search results. Remove this line at launch.
-  robots: { index: false, follow: false },
   title: "TheAnalyst Team | Statistical Analysis and Research Analytics",
   description:
     "Statistical analysis, interpretation and guidance for undergraduate and postgraduate research, academic competitions and business intelligence.",
+  verification: {
+    google: "9bNbQL1aNQ0jypWTJ6_m2LmPnM9DDSH_o31sdOguVSo",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
